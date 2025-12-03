@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f0f4f8;
+    color: #333;
+    height: 100%;
+}
+
+header {
+    background: #4CAF50;
+    padding: 1rem 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li {
+    margin: 0 1rem;
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: #FFD700;
+}
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    background: url('image.png') no-repeat center center;
+    background-size: cover;
+    color: rgb(0, 0, 0);
+    padding: 1rem;
+}
+#journey {
+    padding: 4rem 1rem;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    background: #e0e7ff;
+    border-radius: 12px;
+    margin-top: 2rem;
+}
+#journey h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #4a3aff;
+}
+#journey p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: white;
+}
